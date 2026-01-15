@@ -1,6 +1,6 @@
 # ⚡ Óptima IA - Landing Page
 
-![Preview da Landing Page](/screenshot.png)
+![Preview da Landing Page](./public/screenshot.png)
 
 <div align="center">
 
