@@ -1,0 +1,13 @@
+export { Header } from './Header';
+export { Footer } from './Footer';
+export { BackToTop } from './BackToTop';
+export { WhatsAppButton } from './WhatsAppButton';
+export { CookieConsent } from './CookieConsent';
+export { FAQSection } from './FAQSection';
+export { ContactForm } from './ContactForm';
+export { TypedText } from './TypedText';
+export { ParticlesBackground } from './ParticlesBackground';
+export { TechStackSection } from './sections/TechStackSection';
+export { ChatDemo } from './ChatDemo';
+export { ComparisonSection } from './ComparisonSection';
+export { GoogleAnalytics } from './GoogleAnalytics';
